@@ -1,4 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+
+
+    <application>
+        <activity
+            android:name=".NetPulseActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:taskAffinity="com.netpulse.sdk.inspector"
+            android:label="NetPulse Inspector" />
+    </application>
+
 </manifest>
